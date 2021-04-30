@@ -9,17 +9,25 @@ Root Directory is a clone of a Brooklyn based plant store, Greenery Unlimited, w
 * Provide proper error messages
 
 ## 3. Product Listings (2 days)
+* User can view all plants
+* User can view all pots
+* Products separated by categories
 
 ## 4. Shopping Cart (2 days)
 * User can add items into their shopping cart
 * User can remove items from their shopping cart
 * After adding to cart, user can continue shopping or go to cart
 * Cart will display number of items and price of each for easy editing in cart
+* Only users in certain locations will be able to purchase certain items
+* Set up local delivery for certain locations
 
 ## 5. Search Bar (1 day)
 * User can search any products on site using search bar
+* User can search within categories for different types of plant conditions
 
-## 6. Blog (2 days)
+## 6. Blog / Database (2 days)
+* User can view plant care articles
+* User can go through entire plant care database for each product
 
 ## 7. Production README (0.5 days)
 
