@@ -7,6 +7,9 @@ Root Directory is a clone of a Brooklyn based plant store, Greenery Unlimited, w
 * User can login as 'demo user' for easy access
 * User must be logged in, or logged out for certain features
 * Provide proper error messages
+* User can add address book
+* User has page for past orders
+* User can manage orders
 
 ## 3. Product Listings (2 days)
 * User can view all plants
