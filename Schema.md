@@ -12,3 +12,54 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+## `plants` table
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `name` | string | not null, indexed |
+| `type` | string | not null, indexed |
+| `size` | string | not null, indexed |
+| `light` | string | not null, indexed |
+| `care` | string | not null, indexed |
+| `benefits` | string | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+`size:` within
+-small
+-medium
+-large
+-hanging
+
+`light:` within
+-low_light
+-medium_light
+-high_light
+
+`care:` within
+-beginners
+-experienced
+-adept
+
+`benefits:` within
+-air_purifying
+-easy_plants
+-pet_friendly
+-drought_tolerant
+
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `name` | string | |
+| `type` | string | |
+| `` | string | |
+| | | |
+| | | |
+| | | |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+
+
