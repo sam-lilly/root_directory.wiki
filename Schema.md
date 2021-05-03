@@ -12,6 +12,44 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+`user` has many `addresses`
+`user` has one `cart`
+
+
+## `address` table
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `user_id` | string | foreign key, not null, indexed |
+| `first name` | string | not null |
+| `last name` | string | not null |
+| `street_number` | integer | not null |
+| `street_address_line_1` | string | not null |
+| `street_address_line_2` | string | |
+| `zip_code` | integer | not null, length:5 |
+| `country` | string | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+`address` belongs to `user`
+
+
+## `products` table
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `category` | string | not null |
+| `price` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+`category` within:
+-plants
+-planters
+-accessories
+
 
 ## `plants` table
 
@@ -70,6 +108,32 @@
 | `updated_at` | datetime | not null |
 
 
+## `cart` table
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `user_id` | integer | foreign key, not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+`cart` belongs to `user`
+
+
+## `cart_items` table
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `cart_id` | integer | foreign key, not null, indexed |
+| `product_id` | integer | foreign key, not null, indexed |
+| `quantity` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+
+
+
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
@@ -81,5 +145,6 @@
 | | | |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
 
 
