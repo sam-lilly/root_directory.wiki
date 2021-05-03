@@ -167,6 +167,7 @@
 | `updated_at` | datetime | not null |
 
 `cart` belongs to `user`
+<br>
 `cart` has many `cart_items`
 <br>
 <br>
@@ -203,6 +204,7 @@
 | `updated_at` | datetime | not null |
 
 `orders` belongs to `user`
+<br>
 `orders` belongs to `cart`
 <br>
 <br>
