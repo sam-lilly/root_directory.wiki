@@ -15,6 +15,8 @@
 `user` has many `addresses`
 <br>
 `user` has one `cart`
+<br>
+`user` has many `orders`
 
 
 ## `address` table
@@ -135,6 +137,17 @@
 | `updated_at` | datetime | not null |
 
 
+## `orders` table
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `user_id` | integer | foreign key, not null, indexed |
+| `cart_id` | integer | foreign key, not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+`orders` belongs to `user`
 
 
 | column name | data type | details |
