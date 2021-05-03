@@ -85,7 +85,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`plants` belongs to `product`
+`plant` belongs to `product`
 
 `size:` within
 -small
@@ -131,7 +131,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`planters` belongs to `product`
+`planter` belongs to `product`
 <br>
 <br>
 <br>
@@ -151,7 +151,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`accessories` belongs to `product`
+`accessory` belongs to `product`
 <br>
 <br>
 <br>
@@ -203,9 +203,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`orders` belongs to `user`
+`order` belongs to `user`
 <br>
-`orders` belongs to `cart`
+`order` belongs to `cart`
 <br>
 <br>
 <br>
@@ -241,9 +241,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`comments` belong to `blog`
+`comment` belongs to `blog`
 <br>
-`comments` belong to `user`
+`comment` belongs to `user`
 <br>
 <br>
 <br>
