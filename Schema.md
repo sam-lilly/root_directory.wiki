@@ -1,10 +1,10 @@
-| Users Table| | | | |
-|---|---|---|---|---|
-|  row |  |   |  |   |
-| relations  |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| users table | data type | details |
+|---|---|---|
+|  row |  |   |
+| relations  |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
 
 
 
