@@ -18,7 +18,12 @@
 <br>
 `user` has many `orders`
 <br>
+`user` has many `blogs`
+<br>
 `user` has many `comments`
+<br>
+<br>
+<br>
 
 
 ## `address` table
@@ -38,6 +43,9 @@
 | `updated_at` | datetime | not null |
 
 `address` belongs to `user`
+<br>
+<br>
+<br>
 
 
 ## `products` table
@@ -54,6 +62,9 @@
 -plants
 -planters
 -accessories
+<br>
+<br>
+<br>
 
 
 ## `plants` table
@@ -74,7 +85,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`plants` belong to `product`
+`plants` belongs to `product`
 
 `size:` within
 -small
@@ -97,6 +108,9 @@
 -easy_plants
 -pet_friendly
 -drought_tolerant
+<br>
+<br>
+<br>
 
 
 ## `planters` table
@@ -113,10 +127,34 @@
 | `overview` | text | not null |
 | `details` | text | not null |
 | `dimensions` | text | not null |
+| `price` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`planters` belong to `product`
+`planters` belongs to `product`
+<br>
+<br>
+<br>
+
+
+## `accessories` table
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `product_id` | integer | foreign key, not null |
+| `name` | string | not null |
+| `overview` | text | not null |
+| `details` | text | not null |
+| `dimensions` | text | not null |
+| `price` | integer | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+`accessories` belongs to `product`
+<br>
+<br>
+<br>
 
 
 ## `cart` table
@@ -129,6 +167,10 @@
 | `updated_at` | datetime | not null |
 
 `cart` belongs to `user`
+`cart` has many `cart_items`
+<br>
+<br>
+<br>
 
 
 ## `cart_items` joins table
@@ -142,6 +184,13 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+`cart_items` belong to `cart`
+<br>
+`cart_items` belong to `product`
+<br>
+<br>
+<br>
+
 
 ## `orders` table
 
@@ -154,19 +203,10 @@
 | `updated_at` | datetime | not null |
 
 `orders` belongs to `user`
-
-
-| column name | data type | details |
-|---|---|---|
-| `id` | integer | primary key, not null |
-| `name` | string | |
-| `type` | string | |
-| `` | string | |
-| | | |
-| | | |
-| | | |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
+`orders` belongs to `cart`
+<br>
+<br>
+<br>
 
 
 ## `blog` table
@@ -174,12 +214,9 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
-| `user_id` | string | |
-| `type` | string | |
-| `` | string | |
-| | | |
-| | | |
-| | | |
+| `user_id` | string | foreign key, not null |
+| `title` | string | not null, indexed |
+| `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -189,6 +226,7 @@
 <br>
 <br>
 <br>
+
 
 ## `comments` table
 
@@ -204,4 +242,6 @@
 `comments` belong to `blog`
 <br>
 `comments` belong to `user`
-
+<br>
+<br>
+<br>
