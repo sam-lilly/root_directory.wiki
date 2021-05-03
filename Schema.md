@@ -13,6 +13,7 @@
 | `updated_at` | datetime | not null |
 
 `user` has many `addresses`
+<br>
 `user` has one `cart`
 
 
@@ -56,6 +57,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
+| `product_id` | integer | foreign key, not null |
 | `name` | string | not null, indexed |
 | `type` | string | not null, indexed |
 | `size` | string | not null, indexed |
@@ -96,6 +98,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
+| `product_id` | integer | foreign key, not null |
 | `name` | string | not null |
 | `size` | string | not null |
 | `type` | string | not null |
