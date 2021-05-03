@@ -17,6 +17,8 @@
 `user` has one `cart`
 <br>
 `user` has many `orders`
+<br>
+`user` has many `comments`
 
 
 ## `address` table
@@ -72,6 +74,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+`plants` belong to `product`
+
 `size:` within
 -small
 -medium
@@ -112,6 +116,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+`planters` belong to `product`
+
 
 ## `cart` table
 
@@ -125,7 +131,7 @@
 `cart` belongs to `user`
 
 
-## `cart_items` table
+## `cart_items` joins table
 
 | column name | data type | details |
 |---|---|---|
@@ -163,4 +169,37 @@
 | `updated_at` | datetime | not null |
 
 
+## `blog` table
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `user_id` | string | |
+| `type` | string | |
+| `` | string | |
+| | | |
+| | | |
+| | | |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+`blog` belongs to `user`
+<br>
+`blog` has many `comments`
+<br>
+
+## `comments` table
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `blog_id` | string | foreign key, not null |
+| `user_id` | string | foreign key, not null |
+| `body` | text | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+`comments` belong to `blog`
+<br>
+`comments` belong to `user`
 
