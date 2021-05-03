@@ -6,7 +6,7 @@
 | `email` | string | not null, unique, indexed |
 | `first name` | string | not null |
 | `last name` | string | not null |
-| `username` | string | not null, unique, indexed |
+| `username` | string | not null, unique, indexed, max length: 16 |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, unique, indexed |
 | `created_at` | datetime | not null |
