@@ -1,4 +1,4 @@
-|  Schema Info | |   |   |   |
+| Users Table|
 |---|---|---|---|---|
 |  row |  |   |  |   |
 | relations  |   |   |   |   |
