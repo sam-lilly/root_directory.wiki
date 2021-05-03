@@ -1,4 +1,4 @@
-## `users`
+## `users` table
 
 | column name | data type | details |
 |---|---|---|
