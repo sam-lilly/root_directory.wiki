@@ -187,6 +187,8 @@
 <br>
 `blog` has many `comments`
 <br>
+<br>
+<br>
 
 ## `comments` table
 
