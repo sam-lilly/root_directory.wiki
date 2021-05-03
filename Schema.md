@@ -7,7 +7,7 @@
 |   |   |   |   |   |
 
 
->sdfdsf>  dsfsdf
-s
-***sdfsdfs
-sdffs
+
+n [:follower_id, :followee_id], unique: true
+index on followee_id
+follower_id references users
