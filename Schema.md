@@ -1,5 +1,5 @@
-|  sfdfsdf | sdfsdfsdf  |   |   |   |
+|  Schema Info | |   |   |   |
 |---|---|---|---|---|
-|   | sdfs  |  sdfsdf | sdfsdf  |   |
+|   |  |   |  |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
