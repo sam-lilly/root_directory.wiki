@@ -1,9 +1,5 @@
 Root Directory is a clone of a Brooklyn based plant store, Greenery Unlimited, with an online shop. The site allows for users to log in and purchase plants either for local delivery or shipping on select items. Root Directory also has a blog for plant care as well as user profiles.
 
- Specify which features the user must be logged in to use
- Shopping Cart MVP will take you only 1 day (unless you add map to that MVP allowing for delivery information to be accepted) - specify what you'd like to do
- Specify the Product listing includes the show and index pages
- Include the contact us section of the website as the last MVP feature
  
 ## 1. Hosting on Heroku (0.5 days)
 
@@ -21,6 +17,8 @@ Root Directory is a clone of a Brooklyn based plant store, Greenery Unlimited, w
 ## 3. Product Listings (2 days)
 * User can view all plants
 * User can view all pots
+* Each product will have a show page
+* Products will have an index page for each category
 * Products separated by categories
 
 ## 4. Shopping Cart (1 day)
