@@ -21,8 +21,10 @@
 | `type` | string | not null, indexed |
 | `size` | string | not null, indexed |
 | `light` | string | not null, indexed |
-| `care` | string | not null, indexed |
+| `care_level` | string | not null, indexed |
 | `benefits` | string | not null, indexed |
+| `overview` | text | not null |
+| `care` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -37,7 +39,7 @@
 -medium_light
 -high_light
 
-`care:` within
+`care_level:` within
 -beginners
 -experienced
 -adept
