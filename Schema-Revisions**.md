@@ -37,8 +37,8 @@
 | `street_number` | integer | not null |
 | `street_address_line_1` | string | not null |
 | `street_address_line_2` | string | |
-| `zip_code` | integer | not null, length: 5 |
-| `phone_number` | integer | not null, length: 10 |
+| `zip_code` | string | not null, length: 5 |
+| `phone_number` | string | not null, length: 10 |
 | `country` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -254,7 +254,7 @@
 | `id` | integer | primary key, not null |
 | `name/company` | string | not null |
 | `email` | string | foreign key, not null |
-| `phone_number` | integer | not null, length: 10 |
+| `phone_number` | string | not null, length: 10 |
 | `reference` | string | not null |
 | `body` | text | not null |
 | `created_at` | datetime | not null |
