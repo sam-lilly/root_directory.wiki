@@ -33,7 +33,7 @@
 | `user_id` | string | foreign key, not null, indexed |
 | `first_name` | string | not null |
 | `last_name` | string | not null |
-| `company` | string | not null |
+| `company` | string | |
 | `street_number` | integer | not null |
 | `street_address_line_1` | string | not null |
 | `street_address_line_2` | string | |
