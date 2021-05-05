@@ -37,6 +37,8 @@
 | `street_number` | integer | not null |
 | `street_address_line_1` | string | not null |
 | `street_address_line_2` | string | |
+| `city` | string | not null |
+| `state` | string | not null |
 | `zip_code` | string | not null, length: 5 |
 | `phone_number` | string | not null, length: 10 |
 | `country` | string | not null |
