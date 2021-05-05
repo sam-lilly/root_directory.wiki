@@ -25,7 +25,7 @@
 <br>
 
 
-## `address` table
+## `addresses` table
 
 | column name | data type | details |
 |---|---|---|
