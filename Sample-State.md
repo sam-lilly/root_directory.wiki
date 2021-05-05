@@ -63,7 +63,7 @@
         plants: {
             1: {
                 id: 1,
-                productId: 1
+                productId: 1,
                 name: "sansevieria laurentii",
                 type: "sansevieria",
                 size: "medium",
@@ -75,7 +75,7 @@
             }
             2: {
                 id: 2,
-                productId: 9
+                productId: 9,
                 name: "monstera deliciosa",
                 type: "monstera",
                 size: "large",
@@ -89,13 +89,13 @@
         planters: {
             1: {
                 id: 2,
-                productId: 4
+                productId: 4,
                 name: "Wythe 40 Large Planter",
                 size: "large",
                 color: "white",
                 material: "fiberstone",
                 overview: "The Wythe is a softer take on the ever-popular cylindrical vessel with a rounded bottom.",
-                details: 'Recommended for plants in a 14" grow pot.'
+                details: 'Recommended for plants in a 14" grow pot.',
                 dimensions: 'Measures 15.7" Wide x 15.7" High. Inside Diameter is 13.7".'
             },
             2: {
@@ -148,7 +148,7 @@
                 quantity: 1
             },
             2: {
-                id: 3
+                id: 3,
                 cartId: 1,
                 productId: 2,
                 quantity: 1
