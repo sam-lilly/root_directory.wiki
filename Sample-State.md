@@ -68,11 +68,11 @@
                 type: "sansevieria",
                 size: "medium",
                 light: "low-light",
-                careLevel: "beginners"
+                careLevel: "beginners",
                 benefits: "air-purifying",
                 overview: "Sansevieria is a genus of about 70 species of flowering plants native to Africa, Madagascar and southern Asia.",
                 care: "easy, low humidity"
-            }
+            },
             2: {
                 id: 2,
                 productId: 9,
@@ -139,7 +139,7 @@
                 userId: 2,
                 completed: true,
             },
-        }
+        },
         cartItems: {
             1: {
                 id: 2,
