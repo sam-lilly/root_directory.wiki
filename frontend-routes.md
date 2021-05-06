@@ -11,6 +11,6 @@
 
 
 
-## modals
+## modal
 
 search bar for anything on the site
