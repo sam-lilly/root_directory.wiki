@@ -24,6 +24,8 @@
       - PlantCare
         - AllPlants
           - Plant
+      - Cart
+      - Contact
     - EmailSignUp
     - FooterNav
       - FooterLinks
