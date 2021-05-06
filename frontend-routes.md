@@ -35,7 +35,7 @@
     - Footer
 
 
-* only difference for logged in/ logged out users is when checking out
+* only difference for logged in/ logged out users is when checking out and in account page
 
 
 
