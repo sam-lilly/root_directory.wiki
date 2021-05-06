@@ -11,6 +11,14 @@
       - Logout (if logged in)
       - ShoppingCart
     - [ Main Component ]
+      - Collections
+        - AllPlants
+          - Products
+        - AllPots
+          - Products
+        - AllAccessories
+          - Products
+    - EmailSignUp
     - FooterNav
       - FooterLinks
     - Footer
