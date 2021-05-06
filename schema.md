@@ -120,7 +120,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
-| `product_id` | integer | foreign key, not null |
+| `product_id` | integer | foreign key, not null, indexed |
 | `name` | string | not null |
 | `price` | float | not null, indexed |
 | `size` | string | not null |
@@ -143,7 +143,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
-| `product_id` | integer | foreign key, not null |
+| `product_id` | integer | foreign key, not null, indexed |
 | `name` | string | not null |
 | `price` | float | not null, indexed |
 | `overview` | text | not null |
