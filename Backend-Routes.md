@@ -23,7 +23,7 @@
 * `POST /api/session` - log in user, return user info
 * `DELETE /api/session` - log out user
 
-- users can log in for new session or log out to delete current session
+  - users can log in for new session or log out to delete current session
 
 
 ### `addresses`
@@ -35,9 +35,8 @@
 * `PATCH /api/addresses/:id` - update the specified address
 * `DELETE /api/addresses/:id` - delete specific address from address book
 
-- users can add, edit, and delete addresses
-<br>
-- all routes except show page as they will never be showing a single address
+  - users can add, edit, and delete addresses
+  - all routes except show page as they will never be showing a single address
 
 
 ### `products`
@@ -53,7 +52,7 @@
 * `GET /api/plants` - index page when viewing all plants
 * `GET /api/plants/:id` - show page for specific plant
 
-- index of all plants and show page
+  - index of all plants and show page
 
 
 ### `planters`
@@ -61,7 +60,7 @@
 * `GET /api/planters` - index page when viewing all planters
 * `GET /api/planters/:id` - show page for specific planter
 
-- index of all planters and show page
+  - index of all planters and show page
 
 
 ### `accessories`
@@ -69,7 +68,7 @@
 * `GET /api/accessories` - index page when viewing all accessories
 * `GET /api/accessories/:id` - show page for specific accessory
 
-- index of all accessories and show page
+  - index of all accessories and show page
 
 
 ### `carts`
@@ -77,8 +76,8 @@
 * `GET /api/carts` -index for users cart
 * `DELETE /api/carts` -user can delete whole cart
 
-- index displaying all items in current users cart and ability to remove full cart and restart
-- would I need index page in carts if I have an index page for cart items ?
+  - index displaying all items in current users cart and ability to remove full cart and restart
+  - would I need index page in carts if I have an index page for cart items ?
 
 
 ### `cart_items`
@@ -88,9 +87,8 @@
 * `PATCH /api/cart_items/:id` - edit item in cart, add or remove quantity
 * `DELETE /api/cart_items/:id` - delete item in cart
 
-- users can add, edit, and delete items in cart
-<br>
-- all routes except show page as they will never be showing a single address
+  - users can add, edit, and delete items in cart
+  - all routes except show page as they will never be showing a single address
 
 
 ### `orders`
@@ -98,15 +96,15 @@
 * `GET /api/orders` - index page when viewing all past orders
 * `GET /api/orders/:id` - show page for specific order
 
-- index of all orders of current user and show page
+  - index of all orders of current user and show page
 
 
 ### `blogs`
 
 * `GET /api/blogs` - index page when viewing all blog posts
 * `GET /api/blogs/:id` - show page for specific blog
-<br>
-- index of all blog posts and show page for each
+
+  - index of all blog posts and show page for each
 
 
 ### `plant_db`
@@ -114,7 +112,7 @@
 * `GET /api/blogs` - index page when viewing all of plant database
 * `GET /api/blogs/:id` - show page for specific plant care
 
--- index of all plants in database and show page for each
+ - index of all plants in database and show page for each
 
 
 ### `contacts`
