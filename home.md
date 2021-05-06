@@ -1,1 +1,1 @@
-Welcome to the root_directory wiki!
+welcome to the root_directory wiki!
