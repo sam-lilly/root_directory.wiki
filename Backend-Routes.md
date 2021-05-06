@@ -112,7 +112,7 @@
 * `GET /api/blogs` - index page when viewing all of plant database
 * `GET /api/blogs/:id` - show page for specific plant care
 
- - index of all plants in database and show page for each
+   - index of all plants in database and show page for each
 
 
 ### `contacts`
