@@ -24,6 +24,9 @@
       - PlantCare
         - AllPlants
           - Plant
+      - Account (if logged in)
+          - Addresses
+          - Orders
       - Cart
       - Contact
     - EmailSignUp
