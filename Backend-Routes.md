@@ -77,7 +77,7 @@
 * `DELETE /api/carts` -user can delete whole cart
 
   - index displaying all items in current users cart and ability to remove full cart and restart
-  - would I need index page in carts if I have an index page for cart items ?
+^would I need index page in carts if I have an index page for cart items ?
 
 
 ### `cart_items`
@@ -116,4 +116,8 @@
 
 
 ### `contacts`
+
+* `POST /api/contacts` - create a new contact us inquiry
+
+  - logged in or logged out user can create a new contact request
 
