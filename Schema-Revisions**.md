@@ -17,10 +17,6 @@
 <br>
 `user` has many `orders`
 <br>
-`user` has many `blogs`
-<br>
-`user` has many `comments`
-<br>
 <br>
 <br>
 
@@ -57,7 +53,6 @@
 |---|---|---|
 | `id` | integer | primary key, not null |
 | `category` | string | not null |
-| `price` | float | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -75,8 +70,10 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
-| `product_id` | integer | foreign key, not null |
+| `product_id` | integer | foreign key, not null, indexed |
+| `plant_db_id` | integer | foreign key, not null, indexed |
 | `name` | string | not null, indexed |
+| `price` | float | not null, indexed |
 | `type` | string | not null, indexed |
 | `size` | string | not null, indexed |
 | `light` | string | not null, indexed |
@@ -88,6 +85,7 @@
 | `updated_at` | datetime | not null |
 
 `plant` belongs to `product`
+`plant` belongs to `plant_db`
 
 `size:` within
 -small
@@ -122,6 +120,7 @@
 | `id` | integer | primary key, not null |
 | `product_id` | integer | foreign key, not null |
 | `name` | string | not null |
+| `price` | float | not null, indexed |
 | `size` | string | not null |
 | `color` | string | not null |
 | `material` | string | not null |
@@ -144,6 +143,7 @@
 | `id` | integer | primary key, not null |
 | `product_id` | integer | foreign key, not null |
 | `name` | string | not null |
+| `price` | float | not null, indexed |
 | `overview` | text | not null |
 | `details` | text | not null |
 | `dimensions` | text | not null |
@@ -200,8 +200,16 @@
 | `id` | integer | primary key, not null |
 | `user_id` | integer | foreign key, not null, indexed |
 | `cart_id` | integer | foreign key, not null, indexed |
+| `address_id` | integer | foreign_key, not null, indexed |
+| `delivery_date` | datetime | not null |
+| `delivery_type` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+`delivery_type:` within
+-pickup
+-delivery
+-shipping
 
 `order` belongs to `user`
 <br>
@@ -216,38 +224,37 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
-| `user_id` | string | foreign key, not null |
+| 'image_url' | string | not null |
 | `title` | string | not null, indexed |
 | `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`blog` belongs to `user`
-<br>
-`blog` has many `comments`
+
 <br>
 <br>
 <br>
 
 
-## `comments` table
+## `plant_db` table
 
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
-| `blog_id` | string | foreign key, not null |
-| `user_id` | string | foreign key, not null |
-| `body` | text | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
+| `plant_id` | integer | foreign key, not null, indexed |
+| `placement` | text | |
+| `routine_maintenance` | text | |
+| `recommended_pots` | text | |
+| `recommended_accessories` | text | |
+| `faq` | text | |
+| `standard_planter_instructions` | text | |
+| `self_watering_container_instructions` | text | |
+| `additional_care_guides` | text | |
 
-`comment` belongs to `blog`
-<br>
-`comment` belongs to `user`
+`plant_db` has many `plants`
 <br>
 <br>
 <br>
-
 
 ## `contacts` table
 
