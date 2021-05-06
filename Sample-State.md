@@ -51,20 +51,20 @@
         products: {
             1: {
                 id: 1,
-                category: "plants",
-                price: 55.00,
+                category: "plants"
             },
             2: {
                 id: 2,
-                category: "planters",
-                price: 139.00,
+                category: "planters"
             },
         },
         plants: {
             1: {
                 id: 1,
                 productId: 1,
+                plantDbId: 1,
                 name: "sansevieria laurentii",
+                price: 59.00,
                 type: "sansevieria",
                 size: "medium",
                 light: "low-light",
@@ -76,7 +76,9 @@
             2: {
                 id: 2,
                 productId: 9,
+                plantDbId: 5,
                 name: "monstera deliciosa",
+                price: 110.00,
                 type: "monstera",
                 size: "large",
                 light: "medium-light",
@@ -91,6 +93,7 @@
                 id: 2,
                 productId: 4,
                 name: "Wythe 40 Large Planter",
+                price: 89.00,
                 size: "large",
                 color: "white",
                 material: "fiberstone",
@@ -102,6 +105,7 @@
                 id: 3,
                 productId: 8,
                 name: "Sutton 15 Self Watering Pot",
+                price: 139.00,
                 size: "medium",
                 color: "terracotta",
                 material: "ceramic",
@@ -115,6 +119,7 @@
                 id: 20,
                 productId: 15,
                 name: "Watering Globe",
+                price: 32.00,
                 overview: "Watering globes help keep moisture levels of potted plants consistent.",
                 details: "Handblown glass",
                 dimensions: '10" x 3"'
@@ -123,6 +128,7 @@
                 id: 22,
                 productId: 33,
                 name: "Stainless Watering Can",
+                price: 47.00,
                 overview: "Easy pour and perfect aim with this lightweight and sleek watering can.",
                 details: "Made of stainless steel",
                 dimensions: '14.2" x 5.2" x 6.9"'
@@ -158,40 +164,60 @@
             1: {
                 id: 1,
                 userId: 1,
-                cartId: 1
+                cartId: 1,
+                addressId: 4,
+                deliveryDate: "5/10/2020",
+                deliveryType: "delivery",
+                orderTotal: 259.00
             },
             2: {
                 id: 2,
                 userId: 1,
-                cartId: 4
+                cartId: 4,
+                addressId: 7,
+                deliveryDate: "5/14/2020",
+                deliveryType: "shipped",
+                orderTotal: 119.00
             },
         },
         blog: {
             1: {
                 id: 1,
-                userId: 1,
+                imageUrl: "plants_url",
                 title: "plant paradise",
                 body: "check out this beautiful space"
             },
             2: {
                 id: 1,
-                userId: 2,
+                imageUrl: "cactus_url",
                 title: "cacti",
                 body: "look what happened to my cactus"
             },
         },
-        comments: {
+        plantDb: {
             1: {
                 id: 1,
-                blogId: 1,
-                userId: 2,
-                body: "looks so cozy!!!"
+                plantId: 1,
+                placement: "",
+                routineMaintenance: "",
+                recommendedPots: "",
+                recommendedAccessories: "",
+                faq: "",
+                standardPlanterInstructions: "",
+                selfWateringContainerInstructions: "",
+                additionalCareGuides: ""
             },
             2: {
                 id: 2,
-                blogId: 2,
-                userId: 1,
-                body: "thats wild, how did that happen?!"
+                plantId: 5,
+                placement: "",
+                routineMaintenance: "",
+                recommendedPots: "",
+                recommendedAccessories: "",
+                faq: "",
+                standardPlanterInstructions: "",
+                selfWateringContainerInstructions: "",
+                additionalCareGuides: ""
             },
         },
         contacts: {
