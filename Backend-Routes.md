@@ -15,7 +15,7 @@
 * `GET /api/users/:id` - logged in as current user, shows their specified page
 * `POST /api/users` - create new user
 
-- users can log in and create new user
+-users can log in and create new user
 
 
 ### `sessions`
