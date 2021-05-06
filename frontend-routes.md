@@ -3,7 +3,10 @@
 - Root
   - App
     - NavBar
+      -NavBarLinks
     - [ Main Component ]
+    - FooterNav
+      -FooterLinks
     - Footer
 
 
