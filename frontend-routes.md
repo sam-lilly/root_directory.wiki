@@ -3,7 +3,13 @@
 - Root
   - App
     - NavBar
-      - NavBarLinks
+      - Home
+      - ShopNyc
+      - PlantCare
+      - Info
+      - Login (if logged out)
+      - Logout (if logged in)
+      - ShoppingCart
     - [ Main Component ]
     - FooterNav
       - FooterLinks
