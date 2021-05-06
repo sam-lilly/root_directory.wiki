@@ -43,6 +43,8 @@
 
 `address` belongs to `user`
 <br>
+`address` has many `orders`
+<br>
 <br>
 <br>
 
@@ -215,6 +217,7 @@
 <br>
 `order` belongs to `cart`
 <br>
+`order` belongs to `address`
 <br>
 <br>
 
