@@ -6,29 +6,29 @@
 
 ## API Endpoints
 
-# `users`
+### `users`
 
-# `sessions`
+### `sessions`
 
-# `addresses`
+### `addresses`
 
-# `products`
+### `products`
 
-# `plants`
+### `plants`
 
-# `planters`
+### `planters`
 
-# `accessories`
+### `accessories`
 
-# `carts`
+### `carts`
 
-# `cart_items`
+### `cart_items`
 
-# `orders`
+### `orders`
 
-# `blogs`
+### `blogs`
 
-# `plant_db`
+### `plant_db`
 
-# `contacts`
+### `contacts`
 
