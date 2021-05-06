@@ -105,7 +105,7 @@
 
 * `GET /api/blogs` - index page when viewing all blog posts
 * `GET /api/blogs/:id` - show page for specific blog
-
+<br>
 - index of all blog posts and show page for each
 
 
