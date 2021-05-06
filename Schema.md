@@ -277,3 +277,8 @@
 <br>
 <br>
 <br>
+
+## BONUS 
+
+-setup custom contact us section redirecting to specific blog pages
+-send out emails to recruiters through 'contact us' section
