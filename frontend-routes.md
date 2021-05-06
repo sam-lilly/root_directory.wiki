@@ -13,11 +13,17 @@
     - [ Main Component ]
       - Collections
         - AllPlants
-          - Products
+          - Product
         - AllPots
-          - Products
+          - Product
         - AllAccessories
-          - Products
+          - Product
+      - Blogs
+        - AllPosts
+          - Post
+      - PlantCare
+        - AllPlants
+          - Plant
     - EmailSignUp
     - FooterNav
       - FooterLinks
