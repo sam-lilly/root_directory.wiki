@@ -205,6 +205,7 @@
 | `address_id` | integer | foreign_key, not null, indexed |
 | `delivery_date` | datetime | not null |
 | `delivery_type` | string | not null |
+| `order_total` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
