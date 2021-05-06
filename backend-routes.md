@@ -1,4 +1,4 @@
-# Backend Routes
+# backend routes
 
 
 ## HTML
@@ -7,7 +7,7 @@
 
 
 
-## API Endpoints
+## api endpoints
 
 
 ### `users`
