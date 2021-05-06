@@ -4,9 +4,8 @@
 |---|---|---|
 | `id` | integer | primary key, not null |
 | `email` | string | not null, unique, indexed |
-| `first name` | string | not null |
-| `last name` | string | not null |
-| `username` | string | not null, unique, indexed, max length: 16 |
+| `first_name` | string | not null |
+| `last_name` | string | not null |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, unique, indexed |
 | `created_at` | datetime | not null |
@@ -18,26 +17,26 @@
 <br>
 `user` has many `orders`
 <br>
-`user` has many `blogs`
-<br>
-`user` has many `comments`
-<br>
 <br>
 <br>
 
 
-## `address` table
+## `addresses` table
 
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
 | `user_id` | string | foreign key, not null, indexed |
-| `first name` | string | not null |
-| `last name` | string | not null |
+| `first_name` | string | not null |
+| `last_name` | string | not null |
+| `company` | string | |
 | `street_number` | integer | not null |
 | `street_address_line_1` | string | not null |
 | `street_address_line_2` | string | |
-| `zip_code` | integer | not null, length:5 |
+| `city` | string | not null |
+| `state` | string | not null |
+| `zip_code` | string | not null, length: 5 |
+| `phone_number` | string | not null, length: 10 |
 | `country` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -54,7 +53,6 @@
 |---|---|---|
 | `id` | integer | primary key, not null |
 | `category` | string | not null |
-| `price` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -72,8 +70,10 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
-| `product_id` | integer | foreign key, not null |
+| `product_id` | integer | foreign key, not null, indexed |
+| `plant_db_id` | integer | foreign key, not null, indexed |
 | `name` | string | not null, indexed |
+| `price` | float | not null, indexed |
 | `type` | string | not null, indexed |
 | `size` | string | not null, indexed |
 | `light` | string | not null, indexed |
@@ -81,11 +81,11 @@
 | `benefits` | string | not null, indexed |
 | `overview` | text | not null |
 | `care` | text | not null |
-| `price` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 `plant` belongs to `product`
+`plant` belongs to `plant_db`
 
 `size:` within
 -small
@@ -120,14 +120,13 @@
 | `id` | integer | primary key, not null |
 | `product_id` | integer | foreign key, not null |
 | `name` | string | not null |
+| `price` | float | not null, indexed |
 | `size` | string | not null |
-| `type` | string | not null |
 | `color` | string | not null |
 | `material` | string | not null |
 | `overview` | text | not null |
 | `details` | text | not null |
 | `dimensions` | text | not null |
-| `price` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -144,10 +143,10 @@
 | `id` | integer | primary key, not null |
 | `product_id` | integer | foreign key, not null |
 | `name` | string | not null |
+| `price` | float | not null, indexed |
 | `overview` | text | not null |
 | `details` | text | not null |
 | `dimensions` | text | not null |
-| `price` | integer | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -163,6 +162,7 @@
 |---|---|---|
 | `id` | integer | primary key, not null |
 | `user_id` | integer | foreign key, not null, indexed |
+| `completed` | boolean | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -200,8 +200,16 @@
 | `id` | integer | primary key, not null |
 | `user_id` | integer | foreign key, not null, indexed |
 | `cart_id` | integer | foreign key, not null, indexed |
+| `address_id` | integer | foreign_key, not null, indexed |
+| `delivery_date` | datetime | not null |
+| `delivery_type` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+`delivery_type:` within
+-pickup
+-delivery
+-shipping
 
 `order` belongs to `user`
 <br>
@@ -216,34 +224,56 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
-| `user_id` | string | foreign key, not null |
+| 'image_url' | string | not null |
 | `title` | string | not null, indexed |
 | `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`blog` belongs to `user`
-<br>
-`blog` has many `comments`
+
 <br>
 <br>
 <br>
 
 
-## `comments` table
+## `plant_db` table
 
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
-| `blog_id` | string | foreign key, not null |
-| `user_id` | string | foreign key, not null |
+| `plant_id` | integer | foreign key, not null, indexed |
+| `placement` | text | |
+| `routine_maintenance` | text | |
+| `recommended_pots` | text | |
+| `recommended_accessories` | text | |
+| `faq` | text | |
+| `standard_planter_instructions` | text | |
+| `self_watering_container_instructions` | text | |
+| `additional_care_guides` | text | |
+
+`plant_db` has many `plants`
+<br>
+<br>
+<br>
+
+## `contacts` table
+
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | primary key, not null |
+| `name/company` | string | not null |
+| `email` | string | foreign key, not null |
+| `phone_number` | string | not null, length: 10 |
+| `reference` | string | not null |
 | `body` | text | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`comment` belongs to `blog`
-<br>
-`comment` belongs to `user`
+`reference:` within
+-yelp
+-google
+-instagram
+-pinterest
 <br>
 <br>
 <br>
