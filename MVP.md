@@ -7,7 +7,7 @@ Root Directory is a clone of a Brooklyn based plant store, Greenery Unlimited, w
 * User can sign up, sign in, log out
 * User can login as 'demo user' for easy access
 * User must be logged in, or logged out for certain features
-* User must be logged in to: checkout, keep same items in cart, comment on blogs, or upload blog
+* User must be logged in to: checkout, keep same items in cart
 * User must be logged out to: sign up for new account or log into existing account
 * Provide proper error messages
 * User can add address book
@@ -36,8 +36,8 @@ Root Directory is a clone of a Brooklyn based plant store, Greenery Unlimited, w
 ## 6. Blog / Database (2 days)
 * User can view plant care articles
 * User can go through entire plant care database for each product
-* User can add photo and picture to create their own blog listing
-* User can comment on other users posts
+* Each listing will be linked to the proper plant care database show page
+* Each plant db page will have links to purchase that plant
 
 ## 7. Contact Us Section (1 day)
 * User can contact Root Directory without being logged in by entering email/ and body
@@ -47,9 +47,7 @@ Root Directory is a clone of a Brooklyn based plant store, Greenery Unlimited, w
 ## 8. Production README (0.5 days)
 
 ## BONUS:
-Interactive User Features/Profiles:
-* user can upload photos of plants they own
-* user can follow other users
-* user can like other users photos uploaded
-* user can comment on other users photos
-* user can add wishlists for plants they want 
+Interactive User Features with Contact Us Section:
+*make contact us section more user interactive
+*setup custom contact us section redirecting to specific blog pages
+*send out emails to recruiters through 'contact us' section
