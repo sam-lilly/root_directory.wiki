@@ -224,7 +224,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | primary key, not null |
-| 'image_url' | string | not null |
+| `image_url` | string | not null |
 | `title` | string | not null, indexed |
 | `body` | text | not null |
 | `created_at` | datetime | not null |
