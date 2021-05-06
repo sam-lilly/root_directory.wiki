@@ -32,6 +32,7 @@
     - Footer
 
 
+* only difference for logged in/ logged out users is when checking out
 
 
 
