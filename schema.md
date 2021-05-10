@@ -74,6 +74,7 @@
 | `product_id` | integer | foreign key, not null, indexed |
 | `plant_db_id` | integer | foreign key, not null, indexed |
 | `name` | string | not null, indexed |
+| `inches` | integer | not null, indexed |
 | `price` | float | not null, indexed |
 | `type` | string | not null, indexed |
 | `size` | string | not null, indexed |
