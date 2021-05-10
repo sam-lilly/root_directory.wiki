@@ -11,7 +11,7 @@
       - Logout (if logged in)
       - ShoppingCart
     - [ Main Component ]
-      - Collections
+      - Collections `/collections`
         - AllPlants
           - Product
         - AllPots
