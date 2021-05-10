@@ -42,7 +42,7 @@
 
 `address` belongs to `user`
 <br>
-`address` has many `orders`
+`address` has many `orders` **cannot look up orders by address/ not putting this on the model, (don't think it's necessary)
 <br>
 <br>
 <br>
