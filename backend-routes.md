@@ -29,22 +29,12 @@
 ### `addresses`
 
 * `GET /api/addresses` - shows all users addresses in their address book
-* `GET /api/addresses/new` - form to add a new address
 * `POST /api/addresses` - add a new address to their address book
-* `GET /api/addresses/:id/edit` - form to edit existing address
 * `PATCH /api/addresses/:id` - update the specified address
 * `DELETE /api/addresses/:id` - delete specific address from address book
 
   - users can add, edit, and delete addresses
   - all routes except show page as they will never be showing a single address
-
-
-### `products`
-
-* `GET /api/products` - show a list of all products in specified category
-* `GET /api/products/:id` - show page for specific product
-
-^not sure if need products page since there isn't an index page for all products
 
 
 ### `plants`
@@ -77,8 +67,6 @@
 * `DELETE /api/carts` -user can delete whole cart
 
   - index displaying all items in current users cart and ability to remove full cart and restart
-<br>
-^would I need index page in carts if I have an index page for cart items ?
 
 
 ### `cart_items`
