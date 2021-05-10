@@ -86,7 +86,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`plant` belongs to `product`
+`plant` belongs to `product`<br>
 `plant` belongs to `plant_db`
 
 `size:` within
