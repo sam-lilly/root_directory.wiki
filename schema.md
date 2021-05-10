@@ -246,6 +246,7 @@
 |---|---|---|
 | `id` | integer | primary key, not null |
 | `plant_id` | integer | foreign key, not null, indexed |
+| `name` | string | not null, indexed |
 | `placement` | text | |
 | `routine_maintenance` | text | |
 | `recommended_pots` | text | |
