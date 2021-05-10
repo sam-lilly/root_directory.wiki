@@ -23,14 +23,13 @@
                 firstName: "Samantha",
                 lastName: "Lilly",
                 company: "",
-                streetNumber: "896",
-                streetAddressLine1: "New York Avenue",
-                streetAddressLine2: "",
+                address1: "896 New York Avenue",
+                address2: "",
                 city: "Brooklyn",
                 state: "NY",
+                country: "United States",
                 zipCode: "11206",
-                phoneNumber: "3043954211",
-                country: "USA"
+                phoneNumber: "3043954211"
             },
             2: {
                 id: 2,
@@ -38,14 +37,13 @@
                 firstName: "Alix",
                 lastName: "Brewer",
                 company: "",
-                streetNumber: "4",
-                streetAddressLine1: "Cottage St",
-                streetAddressLine2: "",
+                address1: "4 Cottage St",
+                address2: "",
                 city: "Asheville",
                 state: "NC",
+                country: "United States",
                 zipCode: "28804",
-                phoneNumber: "3043954211",
-                country: "USA"
+                phoneNumber: "3043954211"
             },
         },
         products: {
