@@ -121,11 +121,11 @@
 |---|---|---|
 | `id` | integer | primary key, not null |
 | `product_id` | integer | foreign key, not null, indexed |
-| `name` | string | not null |
+| `name` | string | not null, indexed |
 | `price` | float | not null, indexed |
-| `size` | string | not null |
-| `color` | string | not null |
-| `material` | string | not null |
+| `size` | string | not null, indexed |
+| `color` | string | not null, indexed |
+| `material` | string | not null, indexed |
 | `overview` | text | not null |
 | `details` | text | not null |
 | `dimensions` | text | not null |
@@ -144,7 +144,7 @@
 |---|---|---|
 | `id` | integer | primary key, not null |
 | `product_id` | integer | foreign key, not null, indexed |
-| `name` | string | not null |
+| `name` | string | not null, indexed |
 | `price` | float | not null, indexed |
 | `overview` | text | not null |
 | `details` | text | not null |
