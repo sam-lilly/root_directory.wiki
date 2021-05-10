@@ -256,7 +256,7 @@
 | `self_watering_container_instructions` | text | |
 | `additional_care_guides` | text | |
 
-`plant_db` has many `plants`
+`plant_dbs` has many `plants`
 <br>
 <br>
 <br>
