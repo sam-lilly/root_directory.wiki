@@ -3,7 +3,7 @@
 - Root
   - App
     - NavBar
-      - Home
+      - Home `/`
       - ShopNyc
       - PlantCare
       - Info
@@ -12,23 +12,23 @@
       - ShoppingCart
     - [ Main Component ]
       - Collections `/collections`
-        - AllPlants
-          - Product
-        - AllPots
-          - Product
-        - AllAccessories
-          - Product
-      - Blogs
-        - AllPosts
-          - Post
-      - PlantCare
-        - AllPlants
-          - Plant
-      - Account (if logged in)
-          - Addresses
-          - Orders
-      - Cart
-      - Contact
+        - AllPlants `/collections/plants`
+          - Product `/collections/plants/:id`
+        - AllPots `/collections/planters`
+          - Product `/collections/planters/:id`
+        - AllAccessories `/collections/accessories`
+          - Product `/collections/accessories/:id`
+      - Blogs `/blogs`
+        - AllPosts `/blogs`
+          - Post `/blogs/:post.title`
+      - PlantCare `/plantcare`
+        - AllPlants `/plantcare`
+          - Plant `/plantcare/:plant.name`
+      - Account (if logged in) `/account`
+          - Addresses `account/addresses`
+          - Orders `account/orders`
+      - Cart `/cart`
+      - Contact `/contact`
     - EmailSignUp
     - FooterNav
       - FooterLinks
