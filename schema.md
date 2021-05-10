@@ -267,7 +267,7 @@
 |---|---|---|
 | `id` | integer | primary key, not null |
 | `name/company` | string | not null |
-| `email` | string | foreign key, not null |
+| `email` | string | not null, indexed |
 | `phone_number` | string | not null, length: 10 |
 | `reference` | string | not null |
 | `body` | text | not null |
