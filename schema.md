@@ -158,7 +158,7 @@
 <br>
 
 
-## `cart` table
+## `carts` table
 
 | column name | data type | details |
 |---|---|---|
@@ -223,7 +223,7 @@
 <br>
 
 
-## `blog` table
+## `blogs` table
 
 | column name | data type | details |
 |---|---|---|
@@ -240,7 +240,7 @@
 <br>
 
 
-## `plant_db` table
+## `plant_dbs` table
 
 | column name | data type | details |
 |---|---|---|
