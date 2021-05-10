@@ -30,9 +30,8 @@
 | `first_name` | string | not null |
 | `last_name` | string | not null |
 | `company` | string | |
-| `street_number` | integer | not null |
-| `street_address_line_1` | string | not null |
-| `street_address_line_2` | string | |
+| `address_1` | string | not null |
+| `address_2` | string | |
 | `city` | string | not null |
 | `state` | string | not null |
 | `zip_code` | string | not null, length: 5 |
