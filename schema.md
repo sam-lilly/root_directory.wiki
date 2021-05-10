@@ -34,9 +34,9 @@
 | `address_2` | string | |
 | `city` | string | not null |
 | `state` | string | not null |
+| `country` | string | not null |
 | `zip_code` | string | not null, length: 5 |
 | `phone_number` | string | not null, length: 10 |
-| `country` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
