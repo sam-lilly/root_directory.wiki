@@ -76,7 +76,7 @@
 | `name` | string | not null, indexed |
 | `inches` | integer | not null, indexed |
 | `price` | float | not null, indexed |
-| `type` | string | not null, indexed |
+| `plant_type` | string | not null, indexed |
 | `size` | string | not null, indexed |
 | `light` | string | not null, indexed |
 | `care_level` | string | not null, indexed |
@@ -124,7 +124,7 @@
 | `id` | integer | primary key, not null |
 | `product_id` | integer | foreign key, not null, indexed |
 | `name` | string | not null, indexed |
-| `type` | string | |
+| `planter_type` | string | |
 | `price` | float | not null, indexed |
 | `size` | string | not null, indexed |
 | `color` | string | not null, indexed |
