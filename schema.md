@@ -122,6 +122,7 @@
 | `id` | integer | primary key, not null |
 | `product_id` | integer | foreign key, not null, indexed |
 | `name` | string | not null, indexed |
+| `type` | string | |
 | `price` | float | not null, indexed |
 | `size` | string | not null, indexed |
 | `color` | string | not null, indexed |
