@@ -110,6 +110,8 @@
 -easy_plants
 -pet_friendly
 -drought_tolerant
+*can have more than one of these, need to see how to implement
+
 <br>
 <br>
 <br>
@@ -134,6 +136,25 @@
 | `updated_at` | datetime | not null |
 
 `planter` belongs to `product`
+
+`colors:` within
+-white
+-pale salmon
+-stone
+-terracotta
+-black
+
+`materials:` within
+-ceramic
+-fiberstone
+-recyclable plastic
+
+`type:` to include
+-self watering
+-desktop
+-standing
+*can have more than one of these
+
 <br>
 <br>
 <br>
