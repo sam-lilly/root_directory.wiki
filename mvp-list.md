@@ -47,6 +47,11 @@ Root Directory is a clone of a Brooklyn based plant store, Greenery Unlimited, w
 ## 8. Production README (0.5 days)
 
 ## BONUS:
+
+Products
+*make 2 page product pages/ can go to page 1 or 2
+*also have option for 12 or 24 items per page
+
 Interactive User Features with Contact Us Section:
 *make contact us section more user interactive
 *setup custom contact us section redirecting to specific blog pages
