@@ -29,8 +29,9 @@
 
 ### `addresses`
 
+* `GET /api/addresses` - INDEX shows all users addresses in their address book
+* `GET /api/addresses` - SHOW shows users main address
 * `POST /api/addresses` - CREATE add a new address to their address book
-* `GET /api/addresses` - SHOW shows all users addresses in their address book
 * `PATCH /api/addresses/:id` - UPDATE update the specified address
 * `DELETE /api/addresses/:id` - DESTROY delete specific address from address book
 
