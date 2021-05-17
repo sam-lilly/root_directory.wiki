@@ -83,6 +83,11 @@
 | `benefits` | string | not null, indexed |
 | `overview` | text | not null |
 | `care` | text | not null |
+| `height` | string | not null |
+| `lighting` | string | not null |
+| `lightreq` | string | not null |
+| `water` | string | not null |
+| `humidity` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
