@@ -126,7 +126,7 @@
 | `name` | string | not null, indexed |
 | `planter_type` | string | |
 | `price` | float | not null, indexed |
-|`inches` | integer | not null | *need to add index to this later*
+|`inches` | integer | not null, need to add index to this later |
 | `size` | string | not null, indexed |
 | `color` | string | not null, indexed |
 | `material` | string | not null, indexed |
