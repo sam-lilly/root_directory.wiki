@@ -27,16 +27,16 @@
 |---|---|---|
 | `id` | integer | primary key, not null |
 | `user_id` | string | foreign key, not null, indexed |
-| `first_name` | string | not null |
-| `last_name` | string | not null |
+| `first` | string | not null |
+| `last` | string | not null |
 | `company` | string | |
-| `address_1` | string | not null |
-| `address_2` | string | |
+| `address1` | string | not null |
+| `address2` | string | |
 | `city` | string | not null |
 | `state` | string | not null |
 | `country` | string | not null |
-| `zip_code` | string | not null, length: 5 |
-| `phone_number` | string | not null, length: 10 |
+| `zip` | string | not null, length: 5 |
+| `phone` | string | not null, length: 10 |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
