@@ -198,7 +198,7 @@
 
 `cart` belongs to `user`
 <br>
-`cart` has many `cart_items`
+`cart` has many `items`
 <br>
 <br>
 <br>
@@ -215,9 +215,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-`cart_items` belong to `cart`
+`cart_items` belongs to `cart`
 <br>
-`cart_items` belong to `product`
+`product_id` belongs to `product`
 <br>
 <br>
 <br>
@@ -246,7 +246,7 @@
 <br>
 `order` belongs to `cart`
 <br>
-`order` belongs to `address`
+`order` has one to `address`
 <br>
 <br>
 
