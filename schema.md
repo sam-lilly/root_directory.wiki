@@ -58,9 +58,9 @@
 | `updated_at` | datetime | not null |
 
 `category` within:
--plants
--planters
--accessories
+-plant
+-planter
+-accessory
 <br>
 <br>
 <br>
